@@ -1,0 +1,1 @@
+Repozytorium kanału slack stworzonego na potrzeby Stowarzyszenia Jakości Systemów Informatycznych.
